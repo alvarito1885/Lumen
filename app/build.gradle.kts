@@ -6,13 +6,13 @@ plugins {
 android {
     namespace = "com.mfhapps.lumen"
     compileSdk {
-        version = release(37)
+        version = release(36)
     }
 
     defaultConfig {
         applicationId = "com.mfhapps.lumen"
         minSdk = 31
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
